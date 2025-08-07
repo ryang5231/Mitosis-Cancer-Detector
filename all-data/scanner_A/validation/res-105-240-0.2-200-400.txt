@@ -1,0 +1,73 @@
+
+***** Classifier: SVC *****
+
+F1 (test): 0.023781212841854936
+F1 (vali): 0.017429193899782137
+
+Confusion Matrix (test):
+[[1760  809]
+ [  12   10]]
+
+Confusion Matrix (vali):
+[[1394  886]
+ [  16    8]]
+
+Classification Report (test):
+              precision    recall  f1-score   support
+
+           0       0.99      0.69      0.81      2569
+           1       0.01      0.45      0.02        22
+
+    accuracy                           0.68      2591
+   macro avg       0.50      0.57      0.42      2591
+weighted avg       0.98      0.68      0.80      2591
+
+
+Classification Report (vali):
+              precision    recall  f1-score   support
+
+           0       0.99      0.61      0.76      2280
+           1       0.01      0.33      0.02        24
+
+    accuracy                           0.61      2304
+   macro avg       0.50      0.47      0.39      2304
+weighted avg       0.98      0.61      0.75      2304
+
+--------------------------------------------------
+        
+***** Classifier: RandomForestClassifier *****
+
+F1 (test): 0.023668639053254437
+F1 (vali): 0.028056112224448898
+
+Confusion Matrix (test):
+[[2090  479]
+ [  16    6]]
+
+Confusion Matrix (vali):
+[[1812  468]
+ [  17    7]]
+
+Classification Report (test):
+              precision    recall  f1-score   support
+
+           0       0.99      0.81      0.89      2569
+           1       0.01      0.27      0.02        22
+
+    accuracy                           0.81      2591
+   macro avg       0.50      0.54      0.46      2591
+weighted avg       0.98      0.81      0.89      2591
+
+
+Classification Report (vali):
+              precision    recall  f1-score   support
+
+           0       0.99      0.79      0.88      2280
+           1       0.01      0.29      0.03        24
+
+    accuracy                           0.79      2304
+   macro avg       0.50      0.54      0.46      2304
+weighted avg       0.98      0.79      0.87      2304
+
+--------------------------------------------------
+        

@@ -1,0 +1,37 @@
+
+***** Classifier: SVC *****
+
+IOU (test): 0.0447427293064877
+IOU (vali): 0.12147777082028804
+
+F1 (test): 0.018134715025906734
+F1 (vali): 0.011204481792717087
+
+Confusion Matrix (test):
+[[1986  743]
+ [  15    7]]
+
+Confusion Matrix (vali):
+[[1738  686]
+ [  20    4]]
+
+--------------------------------------------------
+        
+***** Classifier: RandomForestClassifier *****
+
+IOU (test): 0.0
+IOU (vali): 0.0
+
+F1 (test): 0.0
+F1 (vali): 0.0
+
+Confusion Matrix (test):
+[[2725    4]
+ [  22    0]]
+
+Confusion Matrix (vali):
+[[2423    1]
+ [  24    0]]
+
+--------------------------------------------------
+        
